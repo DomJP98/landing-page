@@ -1,0 +1,217 @@
+@font-face {
+    font-family: inter-bold;
+    src: url(./assets/fonts/static/Inter-Bold.ttf);
+}
+@font-face {
+    font-family: inter-extra;
+    src: url(./assets/fonts/static/Inter-ExtraBold.ttf);
+}
+@font-face {
+    font-family: inter-regular;
+    src: url(./assets/fonts/static/Inter-Regular.ttf);
+}
+@font-face{
+  font-family: inter-vaiable;
+  src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: rgb(254, 253, 249);
+}
+
+main{
+  display: grid;
+  margin: auto;
+  align-items: center;
+  max-width: 900px;
+  padding-bottom: 1rem;
+  
+}
+
+nav{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+  'nav nav nav';
+
+  margin: auto;
+  align-items: center;
+  max-width: 900px;
+  grid-area: nav;
+  justify-content: space-between;
+  padding-top: 4rem;
+  padding-bottom: 20px;
+  font-family: inter-regular;
+  
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  padding-left: 78%;
+  font-size: 15px;
+  gap: 1.3rem; 
+}
+
+nav ul li a{
+  text-decoration: none;
+  color: rgb(133, 134, 137);
+  transition: 0s .2s ease-in-out;
+  
+  
+}
+
+nav ul li .active{
+  color: rgb(241, 93, 79);
+}
+
+nav ul li a:hover{
+  color: rgb(241, 93, 79);
+  
+}
+
+main{
+  display: grid;
+  column-gap: 1rem;
+  row-gap: 1.6rem;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    'item1 item1 aside'
+    'item3 item4 aside'
+    'item5 item6 item7'
+}
+main .item1{
+  grid-area: item1;
+}
+
+main .aside{
+  grid-area: aside;
+  display: grid;
+  color: rgb(177, 178, 198);
+  background-color: rgb(0, 0, 26);
+  padding: 1rem;
+  font-family: inter-regular;
+  gap: 0.2rem;
+  line-height: 1.5rem;
+  height: 100%;
+}
+
+main .aside h2{
+  font-family: inter-bold;
+  padding: 0 0 1rem 0;
+  color: rgb(224, 150, 65);
+  border: none;
+}
+
+main .aside p{
+  font-size: 14px;
+}
+
+main .aside h4{
+  color: white;
+  font-size: 16px;
+  font-family: inter-extra;
+}
+
+main .aside .item{
+  display: grid;
+  gap: 2px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border: 1px solid;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+}
+
+main .aside .is-vc{
+  border: none;
+}
+
+main .item3{
+  grid-area: item3;
+  font-family: inter-bold;
+}
+
+main .item3 h1{
+  font-size: 3.5rem;
+  font-weight: bold;  
+  line-height: 3rem;
+}
+
+main .item4{
+  font-family: inter-variable;
+  grid-area: item4;
+  line-height: 1.5rem;
+}
+
+main .item4 button{
+  background: rgb(241, 93, 79);
+  border: none;
+  padding: 10px 2rem;
+  font-weight: bolder;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+main .item5{
+  grid-area: item5;
+}
+
+main .item6{
+  grid-area: item6;
+}
+
+
+main .item7{
+  grid-area: item7;
+}
+
+main .item-flex{
+  display: flex;
+  gap: 0.8rem;
+  padding-top: 1rem;
+  line-height: 1.5rem;
+  font-family: inter-regular;
+}
+
+main .item-flex .content{
+  cursor: pointer;
+}
+
+main .item-flex .content h2{
+  color: rgb(241, 93, 79);
+  line-height: 2rem;
+}
+main .item-flex .content h2 span{
+  color: black;
+  font-family: inter-bold;
+  font-size: 15px;
+  line-height: 2rem;
+
+}
+
+main .item-flex .content p{
+  color: rgb(132, 130, 132);
+  font-size: 14px;
+}
+
+footer{
+  padding-bottom: 1rem;
+  font-family: inter-variable;
+  text-align: center;
+  font-size: 12px;
+}
+
+footer a{
+  text-decoration: none;
+}
+
